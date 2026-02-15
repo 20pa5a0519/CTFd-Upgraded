@@ -1,0 +1,803 @@
+﻿Waiting for db to be ready
+.db is ready
+docker : INFO  [alemb
+ic.runtime.migration]
+ Context impl 
+MySQLImpl.
+At line:1 char:1
++ docker logs ctfd-wh
+ale-platform-ctfd-1 
+2>&1 | Out-File 
+-FilePath C:\U ...
++ ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (INFO  [   
+ alembic....impl     
+MySQLImpl.:Strin    
+g) [], RemoteExc    
+eption
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+INFO  [alembic.runtim
+e.migration] Will 
+assume 
+non-transactional 
+DDL.
+INFO  [alembic.runtim
+e.migration] Context 
+impl MySQLImpl.
+INFO  [alembic.runtim
+e.migration] Will 
+assume 
+non-transactional 
+DDL.
+ * Loaded module, <module 'CTFd.plugins.challenges' from '/opt/CTFd/CTFd/plugins/challenges/__init__.py'>
+[CTFd Whale] Initialized port pool: 10000-10100
+[CTFd Whale] Started successfully
+ * Loaded module, <module 'CTFd.plugins.ctfd-whale' from '/opt/CTFd/CTFd/plugins/ctfd-whale/__init__.py'>
+ * Loaded module, <module 'CTFd.plugins.dynamic_challenges' from '/opt/CTFd/CTFd/plugins/dynamic_challenges/__init__.py'>
+ * Loaded module, <module 'CTFd.plugins.flags' from '/opt/CTFd/CTFd/plugins/flags/__init__.py'>
+INFO  [alembic.runtim
+e.migration] Context 
+impl MySQLImpl.
+INFO  [alembic.runtim
+e.migration] Will 
+assume 
+non-transactional 
+DDL.
+Starting CTFd
+[2026-02-12 11:04:25 
++0000] [1] [INFO] 
+Starting gunicorn 
+20.1.0
+[2026-02-12 11:04:25 
++0000] [1] [INFO] 
+Listening at: 
+http://0.0.0.0:8000 
+(1)
+[2026-02-12 11:04:25 
++0000] [1] [INFO] 
+Using worker: gevent
+[2026-02-12 11:04:25 
++0000] [22] [INFO] 
+Booting worker with 
+pid: 22
+INFO  [alembic.runtim
+e.migration] Context 
+impl MySQLImpl.
+INFO  [alembic.runtim
+e.migration] Will 
+assume 
+non-transactional 
+DDL.
+INFO  [alembic.runtim
+e.migration] Context 
+impl MySQLImpl.
+ * Loaded module, <module 'CTFd.plugins.challenges' from '/opt/CTFd/CTFd/plugins/challenges/__init__.py'>
+INFO  [alembic.runtim
+e.migration] Will 
+assume 
+non-transactional 
+DDL.
+[CTFd Whale] Initialized port pool: 10000-10100
+[CTFd Whale] Started successfully
+ * Loaded module, <module 'CTFd.plugins.ctfd-whale' from '/opt/CTFd/CTFd/plugins/ctfd-whale/__init__.py'>
+ * Loaded module, <module 'CTFd.plugins.dynamic_challenges' from '/opt/CTFd/CTFd/plugins/dynamic_challenges/__init__.py'>
+ * Loaded module, <module 'CTFd.plugins.flags' from '/opt/CTFd/CTFd/plugins/flags/__init__.py'>
+172.22.0.1 - - [12/Feb/2026:11:04:49 +0000] "GET /plugins/ctfd-whale/admin/settings HTTP/1.1" 302 321 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.7627"
+172.22.0.1 - - [12/Feb/2026:11:04:49 +0000] "GET /login?next=%2Fplugins%2Fctfd-whale%2Fadmin%2Fsettings%3F HTTP/1.1" 200 5368 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.7627"
+172.22.0.1 - - [12/Feb/2026:11:05:36 +0000] "GET /plugins/ctfd-whale/container?challenge_id=1 HTTP/1.1" 302 339 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.7627"
+172.22.0.1 - - [12/Feb/2026:11:05:36 +0000] "GET /login?next=%2Fplugins%2Fctfd-whale%2Fcontainer%3Fchallenge_id%3D1 HTTP/1.1" 200 5368 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.7627"
+172.22.0.1 - - [12/Feb/2026:11:06:36 +0000] "GET /login HTTP/1.1" 200 5368 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.7627"
+[02/12/2026 11:06:36] 172.22.0.1 - submitted invalid account information
+172.22.0.1 - - [12/Feb/2026:11:06:36 +0000] "POST /login HTTP/1.1" 200 5670 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.7627"
+172.22.0.1 - - [12/Feb/2026:11:07:07 +0000] "GET /login HTTP/1.1" 200 5368 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.7627"
+[02/12/2026 11:07:07] 172.22.0.1 - submitted invalid account information
+172.22.0.1 - - [12/Feb/2026:11:07:07 +0000] "POST /login HTTP/1.1" 200 5670 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.7627"
+172.22.0.1 - - [12/Feb/2026:11:07:07 +0000] "GET /plugins/ctfd-whale/admin/settings HTTP/1.1" 302 321 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.7627"
+172.22.0.1 - - [12/Feb/2026:11:07:07 +0000] "GET /login?next=%2Fplugins%2Fctfd-whale%2Fadmin%2Fsettings%3F HTTP/1.1" 200 5368 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.7627"
+172.22.0.1 - - [12/Feb/2026:11:07:40 +0000] "GET /login HTTP/1.1" 200 5368 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.7627"
+[02/12/2026 11:07:40] 172.22.0.1 - submitted invalid account information
+172.22.0.1 - - [12/Feb/2026:11:07:40 +0000] "POST /login HTTP/1.1" 200 5670 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.7627"
+172.22.0.1 - - [12/Feb/2026:11:07:40 +0000] "GET /plugins/ctfd-whale/admin/settings HTTP/1.1" 302 321 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.7627"
+172.22.0.1 - - [12/Feb/2026:11:07:41 +0000] "GET /login?next=%2Fplugins%2Fctfd-whale%2Fadmin%2Fsettings%3F HTTP/1.1" 200 5368 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.7627"
+172.22.0.1 - - [12/Feb/2026:11:08:06 +0000] "GET /login HTTP/1.1" 200 5368 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.7627"
+[02/12/2026 11:08:06] 172.22.0.1 - submitted invalid account information
+172.22.0.1 - - [12/Feb/2026:11:08:06 +0000] "POST /login HTTP/1.1" 200 5670 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.7627"
+172.22.0.1 - - [12/Feb/2026:11:08:06 +0000] "GET /admin HTTP/1.1" 302 219 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.7627"
+[2026-02-12 11:09:00 
++0000] [1] [INFO] 
+Handling signal: term
+172.22.0.1 - - [12/Feb/2026:11:08:06 +0000] "GET /login HTTP/1.1" 200 5368 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.7627"
+[2026-02-12 11:09:00 
++0000] [22] [INFO] 
+Worker exiting (pid: 
+22)
+[2026-02-12 11:09:01 
++0000] [1] [INFO] 
+Shutting down: Master
+INFO  [alembic.runtim
+e.migration] Context 
+impl MySQLImpl.
+INFO  [alembic.runtim
+e.migration] Will 
+assume 
+non-transactional 
+DDL.
+INFO  [alembic.runtim
+e.migration] Context 
+impl MySQLImpl.
+INFO  [alembic.runtim
+e.migration] Will 
+assume 
+non-transactional 
+DDL.
+INFO  [alembic.runtim
+e.migration] Context 
+impl MySQLImpl.
+INFO  [alembic.runtim
+e.migration] Will 
+assume 
+non-transactional 
+DDL.
+[2026-02-12 11:09:10 
++0000] [1] [INFO] 
+Starting gunicorn 
+20.1.0
+[2026-02-12 11:09:10 
++0000] [1] [INFO] 
+Listening at: 
+http://0.0.0.0:8000 
+(1)
+[2026-02-12 11:09:10 
++0000] [1] [INFO] 
+Using worker: gevent
+[2026-02-12 11:09:10 
++0000] [23] [INFO] 
+Booting worker with 
+pid: 23
+INFO  [alembic.runtim
+e.migration] Context 
+impl MySQLImpl.
+INFO  [alembic.runtim
+e.migration] Will 
+assume 
+non-transactional 
+DDL.
+INFO  [alembic.runtim
+e.migration] Context 
+impl MySQLImpl.
+INFO  [alembic.runtim
+e.migration] Will 
+assume 
+non-transactional 
+DDL.
+[2026-02-12 11:09:50 
++0000] [23] [ERROR] 
+Error handling 
+request
+Traceback (most 
+recent call last):
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gunicorn/workers/
+base_async.py", line 
+113, in 
+handle_request
+    resp.write_file(r
+espiter)
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gunicorn/http/wsg
+i.py", line 385, in 
+write_file
+    if not self.sendf
+ile(respiter):
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gunicorn/http/wsg
+i.py", line 375, in 
+sendfile
+    self.sock.sendfil
+e(respiter.filelike, 
+count=nbytes)
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gevent/_socket3.p
+y", line 495, in 
+sendfile
+    return self._send
+file_use_send(file, 
+offset, count)
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gevent/_socket3.p
+y", line 425, in 
+_sendfile_use_send
+    self._check_sendf
+ile_params(file, 
+offset, count)
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gevent/_socket3.p
+y", line 470, in _che
+ck_sendfile_params
+    raise ValueError(
+ValueError: count 
+must be a positive 
+integer (got 0)
+Waiting for db to be ready
+db is ready
+ * Loaded module, <module 'CTFd.plugins.challenges' from '/opt/CTFd/CTFd/plugins/challenges/__init__.py'>
+[CTFd Whale] Initialized port pool: 10000-10100
+[CTFd Whale] Started successfully
+ * Loaded module, <module 'CTFd.plugins.ctfd-whale' from '/opt/CTFd/CTFd/plugins/ctfd-whale/__init__.py'>
+ * Loaded module, <module 'CTFd.plugins.dynamic_challenges' from '/opt/CTFd/CTFd/plugins/dynamic_challenges/__init__.py'>
+ * Loaded module, <module 'CTFd.plugins.flags' from '/opt/CTFd/CTFd/plugins/flags/__init__.py'>
+Starting CTFd
+ * Loaded module, <module 'CTFd.plugins.challenges' from '/opt/CTFd/CTFd/plugins/challenges/__init__.py'>
+[CTFd Whale] Initialized port pool: 10000-10100
+[CTFd Whale] Started successfully
+ * Loaded module, <module 'CTFd.plugins.ctfd-whale' from '/opt/CTFd/CTFd/plugins/ctfd-whale/__init__.py'>
+ * Loaded module, <module 'CTFd.plugins.dynamic_challenges' from '/opt/CTFd/CTFd/plugins/dynamic_challenges/__init__.py'>
+ * Loaded module, <module 'CTFd.plugins.flags' from '/opt/CTFd/CTFd/plugins/flags/__init__.py'>
+172.22.0.1 - - [12/Feb/2026:11:09:50 +0000] "GET /admin/challenges/new HTTP/1.1" 302 291 "http://localhost:8000/admin/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:09:50 +0000] "GET /login?next=%2Fadmin%2Fchallenges%2Fnew%3F HTTP/1.1" 200 5368 "http://localhost:8000/admin/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+[2026-02-12 11:09:53 
++0000] [23] [ERROR] 
+Error handling 
+request
+172.22.0.1 - - [12/Feb/2026:11:09:50 +0000] "GET /themes/core/static/css/fonts.min.css?d=ffdb10dc HTTP/1.1" 200 0 "http://localhost:8000/login?next=%2Fadmin%2Fchallenges%2Fnew%3F" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+Traceback (most 
+recent call last):
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gunicorn/workers/
+base_async.py", line 
+113, in 
+handle_request
+    resp.write_file(r
+espiter)
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gunicorn/http/wsg
+i.py", line 385, in 
+write_file
+    if not self.sendf
+ile(respiter):
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gunicorn/http/wsg
+i.py", line 375, in 
+sendfile
+    self.sock.sendfil
+e(respiter.filelike, 
+count=nbytes)
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gevent/_socket3.p
+y", line 495, in 
+sendfile
+    return self._send
+file_use_send(file, 
+offset, count)
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gevent/_socket3.p
+y", line 425, in 
+_sendfile_use_send
+    self._check_sendf
+ile_params(file, 
+offset, count)
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gevent/_socket3.p
+y", line 470, in _che
+ck_sendfile_params
+    raise ValueError(
+ValueError: count 
+must be a positive 
+integer (got 0)
+172.22.0.1 - - [12/Feb/2026:11:09:50 +0000] "GET /themes/core/static/css/main.min.css?d=ffdb10dc HTTP/1.1" 200 0 "http://localhost:8000/login?next=%2Fadmin%2Fchallenges%2Fnew%3F" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:09:50 +0000] "GET /themes/core/static/css/core.min.css?d=ffdb10dc HTTP/1.1" 200 0 "http://localhost:8000/login?next=%2Fadmin%2Fchallenges%2Fnew%3F" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:09:50 +0000] "GET /themes/core/static/js/vendor.bundle.min.js?d=ffdb10dc HTTP/1.1" 200 0 "http://localhost:8000/login?next=%2Fadmin%2Fchallenges%2Fnew%3F" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:09:50 +0000] "GET /themes/core/static/js/helpers.min.js?d=ffdb10dc HTTP/1.1" 200 0 "http://localhost:8000/login?next=%2Fadmin%2Fchallenges%2Fnew%3F" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:09:50 +0000] "GET /themes/core/static/js/pages/main.min.js?d=ffdb10dc HTTP/1.1" 200 0 "http://localhost:8000/login?next=%2Fadmin%2Fchallenges%2Fnew%3F" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:09:51 +0000] "GET /themes/core/static/img/favicon.ico?d=ffdb10dc HTTP/1.1" 200 0 "http://localhost:8000/login?next=%2Fadmin%2Fchallenges%2Fnew%3F" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:09:51 +0000] "GET /events HTTP/1.1" 403 4541 "http://localhost:8000/login?next=%2Fadmin%2Fchallenges%2Fnew%3F" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+[02/12/2026 11:09:53] 172.22.0.1 - sai_udiga logged in
+172.22.0.1 - - [12/Feb/2026:11:09:53 +0000] "POST /login?next=%2Fadmin%2Fchallenges%2Fnew%3F HTTP/1.1" 302 251 "http://localhost:8000/login?next=%2Fadmin%2Fchallenges%2Fnew%3F" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:09:53 +0000] "GET /admin/challenges/new HTTP/1.1" 200 9025 "http://localhost:8000/login?next=%2Fadmin%2Fchallenges%2Fnew%3F" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:09:53 +0000] "GET /themes/admin/static/css/admin.min.css?d=ffdb10dc HTTP/1.1" 200 0 "http://localhost:8000/admin/challenges/new" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:09:53 +0000] "GET /themes/admin/static/css/codemirror.min.css?d=ffdb10dc HTTP/1.1" 200 0 "http://localhost:8000/admin/challenges/new" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:09:53 +0000] "GET /themes/admin/static/js/vendor.bundle.min.js?d=ffdb10dc HTTP/1.1" 200 0 "http://localhost:8000/admin/challenges/new" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:09:53 +0000] "GET /themes/admin/static/js/helpers.min.js?d=ffdb10dc HTTP/1.1" 200 0 "http://localhost:8000/admin/challenges/new" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:09:53 +0000] "GET /themes/admin/static/js/components.min.js?d=ffdb10dc HTTP/1.1" 200 0 "http://localhost:8000/admin/challenges/new" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:09:53 +0000] "GET /themes/admin/static/js/pages/challenge.min.js?d=ffdb10dc HTTP/1.1" 200 0 "http://localhost:8000/admin/challenges/new" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:09:53 +0000] "GET /api/v1/challenges/types HTTP/1.1" 200 11100 "http://localhost:8000/admin/challenges/new" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:09:53 +0000] "GET /plugins/challenges/assets/view.js?_=1770894593420 HTTP/1.1" 200 0 "http://localhost:8000/admin/challenges/new" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:09:53 +0000] "GET /plugins/challenges/assets/create.js?_=1770894593421 HTTP/1.1" 200 0 "http://localhost:8000/admin/challenges/new" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:09:55 +0000] "GET /plugins/ctfd-whale/admin/settings HTTP/1.1" 200 8281 "http://localhost:8000/admin/challenges/new" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:09:55 +0000] "GET /themes/admin/static/js/pages/main.min.js?d=ffdb10dc HTTP/1.1" 200 0 "http://localhost:8000/plugins/ctfd-whale/admin/settings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:09:55 +0000] "GET /plugins/ctfd-whale/assets/config.js HTTP/1.1" 200 0 "http://localhost:8000/plugins/ctfd-whale/admin/settings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:10:07 +0000] "GET /plugins/ctfd-whale/admin/containers HTTP/1.1" 200 5900 "http://localhost:8000/plugins/ctfd-whale/admin/settings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:10:07 +0000] "GET /plugins/ctfd-whale/assets/containers.js HTTP/1.1" 200 0 "http://localhost:8000/plugins/ctfd-whale/admin/containers" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:10:09 +0000] "GET /plugins/ctfd-whale/admin/settings HTTP/1.1" 200 8281 "http://localhost:8000/plugins/ctfd-whale/admin/containers" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+[CTFd Whale] Initialized port pool: 10000-10100
+172.22.0.1 - - [12/Feb/2026:11:11:44 +0000] "PATCH /plugins/ctfd-whale/admin/settings HTTP/1.1" 200 17 "http://localhost:8000/plugins/ctfd-whale/admin/settings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:11:45 +0000] "GET /plugins/ctfd-whale/admin/settings HTTP/1.1" 200 8308 "http://localhost:8000/plugins/ctfd-whale/admin/settings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+127.0.0.1 - - [12/Feb/2026:11:13:26 +0000] "GET /login HTTP/1.1" 200 5368 "-" "python-requests/2.28.1"
+172.22.0.1 - - [12/Feb/2026:11:15:31 +0000] "GET /challenges HTTP/1.1" 302 261 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:15:31 +0000] "GET /challenges HTTP/1.1" 302 261 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:15:31 +0000] "GET /team?next=%2Fchallenges%3F HTTP/1.1" 200 7397 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:15:31 +0000] "GET /team?next=%2Fchallenges%3F HTTP/1.1" 200 7397 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:15:33 +0000] "GET /teams/new HTTP/1.1" 200 7882 "http://localhost:8000/team?next=%2Fchallenges%3F" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:15:38 +0000] "POST /teams/new HTTP/1.1" 302 229 "http://localhost:8000/teams/new" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:15:38 +0000] "GET /challenges HTTP/1.1" 200 7376 "http://localhost:8000/teams/new" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:15:38 +0000] "GET /themes/core/static/css/challenge-board.min.css?d=ffdb10dc HTTP/1.1" 200 0 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:15:38 +0000] "GET /themes/core/static/js/pages/challenges.min.js?d=ffdb10dc HTTP/1.1" 200 0 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:15:38 +0000] "GET /api/v1/challenges HTTP/1.1" 200 273 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:15:42 +0000] "GET /plugins/ctfd-whale/assets/view.js?_=1770894938721 HTTP/1.1" 200 0 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:15:42 +0000] "GET /plugins/ctfd-whale/assets/view.html HTTP/1.1" 200 0 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:15:42 +0000] "GET /api/v1/challenges/1 HTTP/1.1" 200 4241 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:15:42 +0000] "GET /plugins/ctfd-whale/container?challenge_id=NaN HTTP/1.1" 404 7030 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:16:54 +0000] "GET /users HTTP/1.1" 200 8111 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:16:57 +0000] "GET /challenges HTTP/1.1" 200 7376 "http://localhost:8000/users" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:16:57 +0000] "GET /api/v1/challenges HTTP/1.1" 200 273 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:16:58 +0000] "GET /plugins/ctfd-whale/assets/view.js?_=1770895017043 HTTP/1.1" 200 0 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:16:58 +0000] "GET /api/v1/challenges/1 HTTP/1.1" 200 4241 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:16:58 +0000] "GET /plugins/ctfd-whale/container?challenge_id=NaN HTTP/1.1" 404 7030 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+Waiting for db to be ready
+db is ready
+ * Loaded module, <module 'CTFd.plugins.challenges' from '/opt/CTFd/CTFd/plugins/challenges/__init__.py'>
+[CTFd Whale] Initialized port pool: 10000-10100
+[CTFd Whale] Started successfully
+ * Loaded module, <module 'CTFd.plugins.ctfd-whale' from '/opt/CTFd/CTFd/plugins/ctfd-whale/__init__.py'>
+ * Loaded module, <module 'CTFd.plugins.dynamic_challenges' from '/opt/CTFd/CTFd/plugins/dynamic_challenges/__init__.py'>
+ * Loaded module, <module 'CTFd.plugins.flags' from '/opt/CTFd/CTFd/plugins/flags/__init__.py'>
+Starting CTFd
+ * Loaded module, <module 'CTFd.plugins.challenges' from '/opt/CTFd/CTFd/plugins/challenges/__init__.py'>
+[CTFd Whale] Initialized port pool: 10000-10100
+[CTFd Whale] Started successfully
+ * Loaded module, <module 'CTFd.plugins.ctfd-whale' from '/opt/CTFd/CTFd/plugins/ctfd-whale/__init__.py'>
+ * Loaded module, <module 'CTFd.plugins.dynamic_challenges' from '/opt/CTFd/CTFd/plugins/dynamic_challenges/__init__.py'>
+ * Loaded module, <module 'CTFd.plugins.flags' from '/opt/CTFd/CTFd/plugins/flags/__init__.py'>
+172.22.0.1 - - [12/Feb/2026:11:18:31 +0000] "GET /admin/challenges HTTP/1.1" 200 8176 "http://localhost:8000/plugins/ctfd-whale/admin/settings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:31 +0000] "GET /themes/core/static/css/fonts.min.css?d=a0374b75 HTTP/1.1" 200 0 "http://localhost:8000/admin/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:31 +0000] "GET /themes/core/static/css/main.min.css?d=a0374b75 HTTP/1.1" 200 0 "http://localhost:8000/admin/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:31 +0000] "GET /themes/admin/static/css/admin.min.css?d=a0374b75 HTTP/1.1" 200 0 "http://localhost:8000/admin/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:31 +0000] "GET /themes/admin/static/css/challenge-board.min.css?d=a0374b75 HTTP/1.1" 200 0 "http://localhost:8000/admin/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:31 +0000] "GET /themes/admin/static/css/codemirror.min.css?d=a0374b75 HTTP/1.1" 200 0 "http://localhost:8000/admin/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:31 +0000] "GET /themes/admin/static/js/components.min.js?d=a0374b75 HTTP/1.1" 200 0 "http://localhost:8000/admin/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:31 +0000] "GET /themes/admin/static/js/vendor.bundle.min.js?d=a0374b75 HTTP/1.1" 200 0 "http://localhost:8000/admin/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:31 +0000] "GET /themes/admin/static/js/pages/challenges.min.js?d=a0374b75 HTTP/1.1" 200 0 "http://localhost:8000/admin/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:31 +0000] "GET /themes/admin/static/js/helpers.min.js?d=a0374b75 HTTP/1.1" 200 0 "http://localhost:8000/admin/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:31 +0000] "GET /themes/core/static/img/favicon.ico?d=a0374b75 HTTP/1.1" 200 0 "http://localhost:8000/admin/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:33 +0000] "GET /admin/challenges/1 HTTP/1.1" 200 15599 "http://localhost:8000/admin/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:33 +0000] "GET /themes/admin/static/js/pages/challenge.min.js?d=a0374b75 HTTP/1.1" 200 0 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:33 +0000] "GET /themes/admin/static/js/echarts.bundle.min.js?d=a0374b75 HTTP/1.1" 200 0 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:33 +0000] "GET /plugins/ctfd-whale/assets/update.js HTTP/1.1" 200 0 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:34 +0000] "GET /api/v1/challenges/1/flags HTTP/1.1" 200 30 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+[2026-02-12 11:17:48 
++0000] [1] [INFO] 
+Handling signal: term
+INFO  [alembic.runtim
+e.migration] Context 
+impl MySQLImpl.
+INFO  [alembic.runtim
+e.migration] Will 
+assume 
+non-transactional 
+DDL.
+INFO  [alembic.runtim
+e.migration] Context 
+impl MySQLImpl.
+INFO  [alembic.runtim
+e.migration] Will 
+assume 
+non-transactional 
+DDL.
+INFO  [alembic.runtim
+e.migration] Context 
+impl MySQLImpl.
+INFO  [alembic.runtim
+e.migration] Will 
+assume 
+non-transactional 
+DDL.
+[2026-02-12 11:17:55 
++0000] [1] [INFO] 
+Starting gunicorn 
+20.1.0
+[2026-02-12 11:17:55 
++0000] [1] [INFO] 
+Listening at: 
+http://0.0.0.0:8000 
+(1)
+[2026-02-12 11:17:55 
++0000] [1] [INFO] 
+Using worker: gevent
+[2026-02-12 11:17:55 
++0000] [22] [INFO] 
+Booting worker with 
+pid: 22
+INFO  [alembic.runtim
+e.migration] Context 
+impl MySQLImpl.
+INFO  [alembic.runtim
+e.migration] Will 
+assume 
+non-transactional 
+DDL.
+INFO  [alembic.runtim
+e.migration] Context 
+impl MySQLImpl.
+INFO  [alembic.runtim
+e.migration] Will 
+assume 
+non-transactional 
+DDL.
+[2026-02-12 11:18:31 
++0000] [22] [ERROR] 
+Error handling 
+request
+Traceback (most 
+recent call last):
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gunicorn/workers/
+base_async.py", line 
+113, in 
+handle_request
+    resp.write_file(r
+espiter)
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gunicorn/http/wsg
+i.py", line 385, in 
+write_file
+    if not self.sendf
+ile(respiter):
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gunicorn/http/wsg
+i.py", line 375, in 
+sendfile
+    self.sock.sendfil
+e(respiter.filelike, 
+count=nbytes)
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gevent/_socket3.p
+y", line 495, in 
+sendfile
+    return self._send
+file_use_send(file, 
+offset, count)
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gevent/_socket3.p
+y", line 425, in 
+_sendfile_use_send
+    self._check_sendf
+ile_params(file, 
+offset, count)
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gevent/_socket3.p
+y", line 470, in _che
+ck_sendfile_params
+    raise ValueError(
+ValueError: count 
+must be a positive 
+integer (got 0)
+172.22.0.1 - - [12/Feb/2026:11:18:34 +0000] "GET /api/v1/flags/types HTTP/1.1" 200 326 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:34 +0000] "GET /api/v1/challenges/1/topics HTTP/1.1" 200 30 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:34 +0000] "GET /api/v1/challenges/1/tags HTTP/1.1" 200 30 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:34 +0000] "GET /api/v1/challenges/1/requirements HTTP/1.1" 200 32 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:34 +0000] "GET /api/v1/challenges/1/files HTTP/1.1" 200 30 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:34 +0000] "GET /api/v1/challenges/1/hints HTTP/1.1" 200 30 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:34 +0000] "GET /api/v1/comments?challenge_id=1&page=1&per_page=10 HTTP/1.1" 200 135 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:34 +0000] "GET /api/v1/challenges/types HTTP/1.1" 200 11100 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:34 +0000] "GET /api/v1/challenges?view=admin HTTP/1.1" 200 273 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:34 +0000] "GET /plugins/challenges/assets/view.js?_=1770895113919 HTTP/1.1" 200 0 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:34 +0000] "GET /api/v1/challenges/1 HTTP/1.1" 200 4241 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:34 +0000] "GET /plugins/challenges/assets/create.js?_=1770895113920 HTTP/1.1" 200 0 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:34 +0000] "GET /api/v1/challenges?view=admin HTTP/1.1" 200 273 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:52 +0000] "GET /admin/submissions/correct?field=challenge_id&q=1 HTTP/1.1" 200 7338 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:52 +0000] "GET /themes/admin/static/js/pages/submissions.min.js?d=a0374b75 HTTP/1.1" 200 0 "http://localhost:8000/admin/submissions/correct?field=challenge_id&q=1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:55 +0000] "GET /admin/challenges HTTP/1.1" 200 8176 "http://localhost:8000/admin/submissions/correct?field=challenge_id&q=1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:57 +0000] "GET /admin/challenges/1 HTTP/1.1" 200 15599 "http://localhost:8000/admin/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:57 +0000] "GET /api/v1/challenges/1/flags HTTP/1.1" 200 30 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:57 +0000] "GET /api/v1/flags/types HTTP/1.1" 200 326 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:57 +0000] "GET /api/v1/challenges/1/topics HTTP/1.1" 200 30 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:57 +0000] "GET /api/v1/challenges/1/tags HTTP/1.1" 200 30 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:57 +0000] "GET /api/v1/challenges/1/requirements HTTP/1.1" 200 32 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:57 +0000] "GET /api/v1/challenges/1/files HTTP/1.1" 200 30 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:57 +0000] "GET /api/v1/challenges/1/hints HTTP/1.1" 200 30 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:57 +0000] "GET /api/v1/challenges?view=admin HTTP/1.1" 200 273 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:57 +0000] "GET /api/v1/comments?challenge_id=1&page=1&per_page=10 HTTP/1.1" 200 135 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:57 +0000] "GET /api/v1/challenges/types HTTP/1.1" 200 11100 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:57 +0000] "GET /plugins/challenges/assets/view.js?_=1770895137586 HTTP/1.1" 200 0 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:57 +0000] "GET /api/v1/challenges/1 HTTP/1.1" 200 4241 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:57 +0000] "GET /api/v1/challenges?view=admin HTTP/1.1" 200 273 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:57 +0000] "GET /plugins/challenges/assets/create.js?_=1770895137587 HTTP/1.1" 200 0 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:59 +0000] "GET /api/v1/challenges/1 HTTP/1.1" 200 4241 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:59 +0000] "GET /plugins/ctfd-whale/assets/view.js?_=1770895137588 HTTP/1.1" 200 0 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:18:59 +0000] "GET /plugins/ctfd-whale/container?challenge_id=NaN HTTP/1.1" 404 7030 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:19:04 +0000] "GET /plugins/ctfd-whale/admin/settings HTTP/1.1" 200 8307 "http://localhost:8000/admin/challenges/1" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:19:04 +0000] "GET /themes/admin/static/js/pages/main.min.js?d=a0374b75 HTTP/1.1" 200 0 "http://localhost:8000/plugins/ctfd-whale/admin/settings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:19:05 +0000] "GET /plugins/ctfd-whale/admin/containers HTTP/1.1" 200 5899 "http://localhost:8000/plugins/ctfd-whale/admin/settings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:21:58 +0000] "GET /api/v1/challenges HTTP/1.1" 200 273 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:26:58 +0000] "GET /api/v1/challenges HTTP/1.1" 200 273 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:31:58 +0000] "GET /api/v1/challenges HTTP/1.1" 200 273 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [12/Feb/2026:11:36:58 +0000] "GET /api/v1/challenges HTTP/1.1" 200 273 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+[2026-02-12 14:41:04 
++0000] [1] 
+[CRITICAL] WORKER 
+TIMEOUT (pid:22)
+[2026-02-12 14:41:04 
++0000] [22] [INFO] 
+Worker exiting (pid: 
+22)
+[2026-02-12 14:41:05 
++0000] [32] [INFO] 
+Booting worker with 
+pid: 32
+INFO  [alembic.runtim
+e.migration] Context 
+impl MySQLImpl.
+INFO  [alembic.runtim
+e.migration] Will 
+assume 
+non-transactional 
+DDL.
+[2026-02-13 09:35:11 
++0000] [1] 
+[CRITICAL] WORKER 
+TIMEOUT (pid:32)
+[2026-02-13 09:35:11 
++0000] [32] [INFO] 
+Worker exiting (pid: 
+32)
+[2026-02-13 09:35:12 
++0000] [1] [WARNING] 
+Worker with pid 32 
+was terminated due 
+to signal 9
+[2026-02-13 09:35:12 
++0000] [40] [INFO] 
+Booting worker with 
+pid: 40
+INFO  [alembic.runtim
+e.migration] Context 
+impl MySQLImpl.
+INFO  [alembic.runtim
+e.migration] Will 
+assume 
+non-transactional 
+DDL.
+INFO  [alembic.runtim
+e.migration] Context 
+impl MySQLImpl.
+INFO  [alembic.runtim
+e.migration] Will 
+assume 
+non-transactional 
+DDL.
+ * Loaded module, <module 'CTFd.plugins.challenges' from '/opt/CTFd/CTFd/plugins/challenges/__init__.py'>
+[CTFd Whale] Initialized port pool: 10000-10100
+[CTFd Whale] Started successfully
+ * Loaded module, <module 'CTFd.plugins.ctfd-whale' from '/opt/CTFd/CTFd/plugins/ctfd-whale/__init__.py'>
+ * Loaded module, <module 'CTFd.plugins.dynamic_challenges' from '/opt/CTFd/CTFd/plugins/dynamic_challenges/__init__.py'>
+ * Loaded module, <module 'CTFd.plugins.flags' from '/opt/CTFd/CTFd/plugins/flags/__init__.py'>
+172.22.0.1 - - [13/Feb/2026:09:35:36 +0000] "GET /plugins/ctfd-whale/assets/view.js?_=1770895017045 HTTP/1.1" 200 0 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:35:37 +0000] "GET /plugins/ctfd-whale/assets/view.js?_=1770895017044 HTTP/1.1" 200 0 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:35:37 +0000] "GET /plugins/ctfd-whale/assets/view.html HTTP/1.1" 304 0 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:35:37 +0000] "GET /api/v1/challenges HTTP/1.1" 200 273 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:35:38 +0000] "GET /api/v1/challenges/1 HTTP/1.1" 200 4241 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:35:38 +0000] "GET /themes/core/static/img/favicon.ico?d=ffdb10dc HTTP/1.1" 200 0 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:35:38 +0000] "GET /challenges HTTP/1.1" 200 7376 "http://localhost:8000/users" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:35:38 +0000] "GET /api/v1/challenges/1 HTTP/1.1" 200 4241 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:35:38 +0000] "GET /themes/core/static/css/main.min.css?d=3a3138b5 HTTP/1.1" 200 0 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:35:39 +0000] "GET /themes/core/static/css/fonts.min.css?d=3a3138b5 HTTP/1.1" 200 0 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:35:39 +0000] "GET /themes/core/static/css/core.min.css?d=3a3138b5 HTTP/1.1" 200 0 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:35:39 +0000] "GET /themes/core/static/css/challenge-board.min.css?d=3a3138b5 HTTP/1.1" 200 0 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:35:39 +0000] "GET /themes/core/static/js/vendor.bundle.min.js?d=3a3138b5 HTTP/1.1" 200 0 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:35:39 +0000] "GET /themes/core/static/js/helpers.min.js?d=3a3138b5 HTTP/1.1" 200 0 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+[2026-02-13 09:35:39 
++0000] [40] [ERROR] 
+Error handling 
+request
+Traceback (most 
+recent call last):
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gunicorn/workers/
+base_async.py", line 
+113, in 
+handle_request
+    resp.write_file(r
+espiter)
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gunicorn/http/wsg
+i.py", line 385, in 
+write_file
+    if not self.sendf
+ile(respiter):
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gunicorn/http/wsg
+i.py", line 375, in 
+sendfile
+    self.sock.sendfil
+e(respiter.filelike, 
+count=nbytes)
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gevent/_socket3.p
+y", line 495, in 
+sendfile
+    return self._send
+file_use_send(file, 
+offset, count)
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gevent/_socket3.p
+y", line 425, in 
+_sendfile_use_send
+    self._check_sendf
+ile_params(file, 
+offset, count)
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gevent/_socket3.p
+y", line 470, in _che
+ck_sendfile_params
+    raise ValueError(
+ValueError: count 
+must be a positive 
+integer (got 0)
+172.22.0.1 - - [13/Feb/2026:09:35:39 +0000] "GET /themes/core/static/js/pages/challenges.min.js?d=3a3138b5 HTTP/1.1" 200 0 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:35:39 +0000] "GET /plugins/ctfd-whale/container?challenge_id=NaN HTTP/1.1" 404 7030 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:35:39 +0000] "GET /themes/core/static/fonts/raleway-latin-500.woff2 HTTP/1.1" 200 0 "http://localhost:8000/themes/core/static/css/fonts.min.css?d=3a3138b5" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:35:39 +0000] "GET /themes/core/static/fonts/lato-latin-400.woff2 HTTP/1.1" 200 0 "http://localhost:8000/themes/core/static/css/fonts.min.css?d=3a3138b5" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:35:40 +0000] "GET /themes/core/static/fonts/fa-solid-900.woff2 HTTP/1.1" 200 0 "http://localhost:8000/themes/core/static/css/fonts.min.css?d=3a3138b5" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:35:40 +0000] "GET /themes/core/static/sounds/notification.webm HTTP/1.1" 200 0 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:35:40 +0000] "GET /themes/core/static/img/favicon.ico?d=3a3138b5 HTTP/1.1" 200 0 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:35:40 +0000] "GET /api/v1/challenges HTTP/1.1" 200 273 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:35:40 +0000] "GET /themes/core/static/fonts/lato-latin-700.woff2 HTTP/1.1" 200 0 "http://localhost:8000/themes/core/static/css/fonts.min.css?d=3a3138b5" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:35:41 +0000] "GET /plugins/ctfd-whale/assets/view.js?_=1770975339250 HTTP/1.1" 200 0 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:35:41 +0000] "GET /api/v1/challenges/1 HTTP/1.1" 200 4241 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:35:41 +0000] "GET /plugins/ctfd-whale/container?challenge_id=NaN HTTP/1.1" 404 7030 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:35:47 +0000] "GET /users HTTP/1.1" 200 8111 "http://localhost:8000/challenges" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:35:47 +0000] "GET /themes/core/static/js/pages/main.min.js?d=3a3138b5 HTTP/1.1" 200 0 "http://localhost:8000/users" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:35:55 +0000] "GET /admin HTTP/1.1" 302 241 "http://localhost:8000/users" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:36:01 +0000] "GET /admin/statistics HTTP/1.1" 200 6954 "http://localhost:8000/users" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:36:01 +0000] "GET /themes/admin/static/css/admin.min.css?d=3a3138b5 HTTP/1.1" 200 0 "http://localhost:8000/admin/statistics" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:36:01 +0000] "GET /themes/admin/static/css/codemirror.min.css?d=3a3138b5 HTTP/1.1" 200 0 "http://localhost:8000/admin/statistics" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+[2026-02-13 09:36:01 
++0000] [40] [ERROR] 
+Error handling 
+request
+Traceback (most 
+recent call last):
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gunicorn/workers/
+base_async.py", line 
+113, in 
+handle_request
+    resp.write_file(r
+espiter)
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gunicorn/http/wsg
+i.py", line 385, in 
+write_file
+    if not self.sendf
+ile(respiter):
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gunicorn/http/wsg
+i.py", line 375, in 
+sendfile
+    self.sock.sendfil
+e(respiter.filelike, 
+count=nbytes)
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gevent/_socket3.p
+y", line 495, in 
+sendfile
+    return self._send
+file_use_send(file, 
+offset, count)
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gevent/_socket3.p
+y", line 425, in 
+_sendfile_use_send
+    self._check_sendf
+ile_params(file, 
+offset, count)
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gevent/_socket3.p
+y", line 470, in _che
+ck_sendfile_params
+    raise ValueError(
+ValueError: count 
+must be a positive 
+integer (got 0)
+172.22.0.1 - - [13/Feb/2026:09:36:01 +0000] "GET /themes/admin/static/js/vendor.bundle.min.js?d=3a3138b5 HTTP/1.1" 200 0 "http://localhost:8000/admin/statistics" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:36:01 +0000] "GET /themes/admin/static/js/helpers.min.js?d=3a3138b5 HTTP/1.1" 200 0 "http://localhost:8000/admin/statistics" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:36:01 +0000] "GET /themes/admin/static/js/components.min.js?d=3a3138b5 HTTP/1.1" 200 0 "http://localhost:8000/admin/statistics" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:36:01 +0000] "GET /themes/admin/static/js/pages/statistics.min.js?d=3a3138b5 HTTP/1.1" 200 0 "http://localhost:8000/admin/statistics" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:36:01 +0000] "GET /themes/admin/static/js/echarts.bundle.min.js?d=3a3138b5 HTTP/1.1" 200 0 "http://localhost:8000/admin/statistics" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+[2026-02-13 09:36:01 
++0000] [40] [ERROR] 
+Error handling 
+request
+Traceback (most 
+recent call last):
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gunicorn/workers/
+base_async.py", line 
+113, in 
+handle_request
+    resp.write_file(r
+espiter)
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gunicorn/http/wsg
+i.py", line 385, in 
+write_file
+    if not self.sendf
+ile(respiter):
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gunicorn/http/wsg
+i.py", line 375, in 
+sendfile
+    self.sock.sendfil
+e(respiter.filelike, 
+count=nbytes)
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gevent/_socket3.p
+y", line 495, in 
+sendfile
+    return self._send
+file_use_send(file, 
+offset, count)
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gevent/_socket3.p
+y", line 425, in 
+_sendfile_use_send
+    self._check_sendf
+ile_params(file, 
+offset, count)
+  File "/opt/venv/lib
+/python3.9/site-packa
+ges/gevent/_socket3.p
+y", line 470, in _che
+ck_sendfile_params
+    raise ValueError(
+ValueError: count 
+must be a positive 
+integer (got 0)
+172.22.0.1 - - [13/Feb/2026:09:36:02 +0000] "GET /api/v1/statistics/challenges/solves HTTP/1.1" 200 79 "http://localhost:8000/admin/statistics" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:36:02 +0000] "GET /themes/core/static/fonts/fa-regular-400.woff2 HTTP/1.1" 200 0 "http://localhost:8000/themes/core/static/css/fonts.min.css?d=3a3138b5" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:36:02 +0000] "GET /api/v1/statistics/submissions/type HTTP/1.1" 200 30 "http://localhost:8000/admin/statistics" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:36:02 +0000] "GET /api/v1/statistics/challenges/category HTTP/1.1" 200 38 "http://localhost:8000/admin/statistics" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:36:02 +0000] "GET /api/v1/statistics/challenges/solves/percentages HTTP/1.1" 200 85 "http://localhost:8000/admin/statistics" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+172.22.0.1 - - [13/Feb/2026:09:36:02 +0000] "GET /api/v1/statistics/scores/distribution HTTP/1.1" 200 44 "http://localhost:8000/admin/statistics" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"

@@ -1,0 +1,516 @@
+/*
+ * CTFd CyberSec Theme — Global Override
+ * Injected by CTFd-Whale plugin into every page
+ */
+
+/* ====== Google Fonts ====== */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Share+Tech+Mono&family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+/* ====== CSS Variables ====== */
+:root {
+  --cyber-bg-deep: #050510;
+  --cyber-bg-main: #0a0a1a;
+  --cyber-bg-card: #0f1123;
+  --cyber-bg-card-hover: #141630;
+  --cyber-border: rgba(0, 240, 255, 0.12);
+  --cyber-border-bright: rgba(0, 240, 255, 0.3);
+  --cyber-neon: #00f0ff;
+  --cyber-neon-dim: rgba(0, 240, 255, 0.6);
+  --cyber-accent: #e94560;
+  --cyber-accent-dim: rgba(233, 69, 96, 0.6);
+  --cyber-green: #00ff88;
+  --cyber-purple: #a855f7;
+  --cyber-gold: #ffa657;
+  --cyber-text: #c9d1d9;
+  --cyber-text-bright: #e6edf3;
+  --cyber-text-muted: #6e7681;
+  --cyber-glow: 0 0 15px rgba(0, 240, 255, 0.2);
+  --cyber-glow-strong: 0 0 30px rgba(0, 240, 255, 0.3);
+  --cyber-font-heading: 'Orbitron', sans-serif;
+  --cyber-font-body: 'JetBrains Mono', 'Share Tech Mono', monospace;
+}
+
+/* ====== Base ====== */
+body {
+  background: var(--cyber-bg-deep) !important;
+  color: var(--cyber-text) !important;
+  font-family: var(--cyber-font-body) !important;
+}
+
+/* ====== Navbar ====== */
+.navbar, nav.navbar {
+  background: linear-gradient(180deg, #0a0a1f 0%, #0d0d28 100%) !important;
+  border-bottom: 2px solid var(--cyber-neon) !important;
+  box-shadow: 0 2px 30px rgba(0, 240, 255, 0.1) !important;
+}
+.navbar-brand, .navbar .navbar-brand {
+  font-family: var(--cyber-font-heading) !important;
+  color: var(--cyber-neon) !important;
+  text-shadow: 0 0 20px rgba(0, 240, 255, 0.5);
+  font-weight: 700 !important;
+  letter-spacing: 2px;
+}
+.navbar .nav-link, .navbar .navbar-nav .nav-link {
+  color: var(--cyber-text) !important;
+  font-family: var(--cyber-font-body) !important;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.85rem;
+  transition: all 0.3s ease !important;
+  position: relative;
+}
+.navbar .nav-link:hover, .navbar .nav-link.active {
+  color: var(--cyber-neon) !important;
+  text-shadow: 0 0 10px rgba(0, 240, 255, 0.4);
+}
+.navbar .nav-link.active::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--cyber-neon);
+  box-shadow: 0 0 8px var(--cyber-neon);
+}
+
+/* ====== Jumbotron / Headers ====== */
+.jumbotron, .jumbotron-fluid {
+  background: linear-gradient(135deg, var(--cyber-bg-deep) 0%, #0d1117 50%, #1a0a2e 100%) !important;
+  color: var(--cyber-text-bright) !important;
+  border-bottom: 2px solid var(--cyber-neon) !important;
+  box-shadow: 0 4px 30px rgba(0, 240, 255, 0.1) !important;
+}
+.jumbotron h1, .jumbotron-fluid h1 {
+  font-family: var(--cyber-font-heading) !important;
+  color: var(--cyber-neon) !important;
+  text-shadow: 0 0 30px rgba(0, 240, 255, 0.4) !important;
+  letter-spacing: 3px;
+}
+
+/* ====== Cards ====== */
+.card, .modal-content {
+  background: var(--cyber-bg-card) !important;
+  border: 1px solid var(--cyber-border) !important;
+  border-radius: 8px !important;
+  transition: all 0.3s ease;
+}
+.card:hover {
+  border-color: var(--cyber-border-bright) !important;
+  box-shadow: var(--cyber-glow) !important;
+}
+.card-header {
+  background: rgba(0, 240, 255, 0.05) !important;
+  border-bottom: 1px solid var(--cyber-border) !important;
+}
+.card-title, .card h5, .card h4 {
+  color: var(--cyber-neon) !important;
+  font-family: var(--cyber-font-heading) !important;
+  font-size: 1rem !important;
+}
+
+/* ====== Challenge Cards (main challenges page) ====== */
+.challenge-button {
+  background: var(--cyber-bg-card) !important;
+  border: 1px solid var(--cyber-border) !important;
+  color: var(--cyber-text) !important;
+  transition: all 0.3s ease !important;
+  font-family: var(--cyber-font-body) !important;
+  position: relative;
+  overflow: hidden;
+}
+.challenge-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--cyber-neon), transparent);
+  transition: left 0.5s ease;
+}
+.challenge-button:hover {
+  border-color: var(--cyber-neon) !important;
+  box-shadow: var(--cyber-glow) !important;
+  transform: translateY(-2px);
+}
+.challenge-button:hover::before {
+  left: 100%;
+}
+.challenge-button .challenge-name {
+  color: var(--cyber-text-bright) !important;
+  font-weight: 600;
+}
+.challenge-button .challenge-value, .challenge-button .badge {
+  color: var(--cyber-neon) !important;
+}
+.challenge-button.solved {
+  border-color: var(--cyber-green) !important;
+  box-shadow: 0 0 10px rgba(0, 255, 136, 0.1) !important;
+}
+.challenge-button.solved::after {
+  content: '✓';
+  position: absolute;
+  top: 5px;
+  right: 8px;
+  color: var(--cyber-green);
+  font-size: 1.2rem;
+  text-shadow: 0 0 8px rgba(0, 255, 136, 0.5);
+}
+
+/* ====== Challenge Modal ====== */
+.modal-dialog .modal-content {
+  background: var(--cyber-bg-card) !important;
+  border: 1px solid var(--cyber-border-bright) !important;
+  box-shadow: 0 0 50px rgba(0, 240, 255, 0.15) !important;
+}
+.challenge-name, h2.challenge-name {
+  font-family: var(--cyber-font-heading) !important;
+  color: var(--cyber-neon) !important;
+  text-shadow: 0 0 15px rgba(0, 240, 255, 0.3);
+}
+.challenge-value, h3.challenge-value {
+  color: var(--cyber-gold) !important;
+  font-family: var(--cyber-font-heading) !important;
+}
+.challenge-desc {
+  color: var(--cyber-text) !important;
+  line-height: 1.7;
+}
+
+/* ====== Tabs ====== */
+.nav-tabs {
+  border-bottom: 2px solid var(--cyber-border) !important;
+}
+.nav-tabs .nav-link {
+  color: var(--cyber-text-muted) !important;
+  font-family: var(--cyber-font-body) !important;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  border: none !important;
+  transition: all 0.3s ease;
+}
+.nav-tabs .nav-link:hover {
+  color: var(--cyber-neon) !important;
+  border: none !important;
+}
+.nav-tabs .nav-link.active {
+  background: transparent !important;
+  color: var(--cyber-neon) !important;
+  border: none !important;
+  border-bottom: 2px solid var(--cyber-neon) !important;
+  text-shadow: 0 0 10px rgba(0, 240, 255, 0.3);
+}
+
+/* ====== Forms ====== */
+.form-control, input.form-control, select.form-control, textarea.form-control {
+  background: #0d1117 !important;
+  border: 1px solid var(--cyber-border) !important;
+  color: var(--cyber-text-bright) !important;
+  font-family: var(--cyber-font-body) !important;
+  transition: all 0.3s ease;
+}
+.form-control:focus {
+  border-color: var(--cyber-neon) !important;
+  box-shadow: 0 0 15px rgba(0, 240, 255, 0.2) !important;
+  background: #0d1117 !important;
+  color: var(--cyber-text-bright) !important;
+}
+.form-control::placeholder {
+  color: var(--cyber-text-muted) !important;
+}
+label, .form-label {
+  color: var(--cyber-text) !important;
+  font-family: var(--cyber-font-body) !important;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.5px;
+}
+
+/* ====== Buttons ====== */
+.btn-primary, .btn-outline-primary {
+  background: linear-gradient(135deg, var(--cyber-neon) 0%, #0080ff 100%) !important;
+  border: none !important;
+  color: #0a0a0f !important;
+  font-family: var(--cyber-font-heading) !important;
+  font-weight: 700 !important;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.85rem;
+  transition: all 0.3s ease !important;
+}
+.btn-primary:hover, .btn-outline-primary:hover {
+  box-shadow: 0 0 25px rgba(0, 240, 255, 0.4) !important;
+  transform: translateY(-1px);
+}
+.btn-success {
+  background: linear-gradient(135deg, #00ff88 0%, #00cc6a 100%) !important;
+  border: none !important;
+  color: #0a0a0f !important;
+  font-family: var(--cyber-font-heading) !important;
+  font-weight: 700 !important;
+}
+.btn-danger {
+  background: linear-gradient(135deg, #e94560 0%, #c0392b 100%) !important;
+  border: none !important;
+  color: #fff !important;
+  font-family: var(--cyber-font-heading) !important;
+  font-weight: 700 !important;
+}
+.btn-outline-secondary, #challenge-submit {
+  background: transparent !important;
+  border: 2px solid var(--cyber-neon) !important;
+  color: var(--cyber-neon) !important;
+  font-family: var(--cyber-font-heading) !important;
+  font-weight: 700 !important;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease !important;
+}
+.btn-outline-secondary:hover, #challenge-submit:hover {
+  background: var(--cyber-neon) !important;
+  color: #0a0a0f !important;
+  box-shadow: 0 0 20px rgba(0, 240, 255, 0.4) !important;
+}
+.btn-info, .btn-hint, .btn-file {
+  background: rgba(168, 85, 247, 0.2) !important;
+  border: 1px solid rgba(168, 85, 247, 0.4) !important;
+  color: var(--cyber-purple) !important;
+  transition: all 0.3s ease !important;
+}
+.btn-info:hover, .btn-hint:hover, .btn-file:hover {
+  background: rgba(168, 85, 247, 0.3) !important;
+  border-color: var(--cyber-purple) !important;
+  box-shadow: 0 0 15px rgba(168, 85, 247, 0.3) !important;
+}
+
+/* ====== Tables ====== */
+.table {
+  color: var(--cyber-text) !important;
+  font-family: var(--cyber-font-body) !important;
+}
+.table thead th, .table thead td {
+  background: rgba(0, 240, 255, 0.05) !important;
+  border-bottom: 2px solid var(--cyber-border-bright) !important;
+  color: var(--cyber-neon) !important;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.75rem;
+}
+.table-striped tbody tr:nth-of-type(odd) {
+  background: rgba(0, 240, 255, 0.02) !important;
+}
+.table-striped tbody tr:nth-of-type(even) {
+  background: var(--cyber-bg-card) !important;
+}
+.table tbody tr {
+  transition: all 0.2s ease;
+  border-bottom: 1px solid rgba(0, 240, 255, 0.05) !important;
+}
+.table tbody tr:hover {
+  background: rgba(0, 240, 255, 0.06) !important;
+}
+.table td, .table th {
+  border-color: rgba(0, 240, 255, 0.05) !important;
+}
+
+/* ====== Alerts ====== */
+.alert-success, #result-notification.alert-success {
+  background: rgba(0, 255, 136, 0.1) !important;
+  border: 1px solid rgba(0, 255, 136, 0.3) !important;
+  color: var(--cyber-green) !important;
+}
+.alert-danger, #result-notification.alert-danger {
+  background: rgba(233, 69, 96, 0.15) !important;
+  border: 1px solid rgba(233, 69, 96, 0.3) !important;
+  color: var(--cyber-accent) !important;
+}
+.alert-warning, #result-notification.alert-warning {
+  background: rgba(255, 166, 87, 0.1) !important;
+  border: 1px solid rgba(255, 166, 87, 0.3) !important;
+  color: var(--cyber-gold) !important;
+}
+.alert-info, #result-notification.alert-info {
+  background: rgba(0, 240, 255, 0.1) !important;
+  border: 1px solid rgba(0, 240, 255, 0.2) !important;
+  color: var(--cyber-neon) !important;
+}
+
+/* ====== Scoreboard ====== */
+.scoreboard-top .team-name, .user-score, .team-score {
+  color: var(--cyber-text-bright) !important;
+  font-family: var(--cyber-font-heading) !important;
+}
+.scoreboard-top .badge, .place-badge {
+  font-family: var(--cyber-font-heading) !important;
+}
+
+/* ====== Footer ====== */
+footer, .footer {
+  background: var(--cyber-bg-deep) !important;
+  border-top: 1px solid var(--cyber-border) !important;
+  color: var(--cyber-text-muted) !important;
+}
+footer a, .footer a {
+  color: var(--cyber-neon-dim) !important;
+}
+
+/* ====== Links ====== */
+a {
+  color: var(--cyber-neon) !important;
+  transition: all 0.2s ease;
+}
+a:hover {
+  color: #33f3ff !important;
+  text-shadow: 0 0 8px rgba(0, 240, 255, 0.3);
+  text-decoration: none !important;
+}
+
+/* ====== Badges ====== */
+.badge {
+  font-family: var(--cyber-font-body) !important;
+}
+.badge-info, .badge.bg-info {
+  background: rgba(0, 240, 255, 0.15) !important;
+  border: 1px solid rgba(0, 240, 255, 0.3) !important;
+  color: var(--cyber-neon) !important;
+}
+.badge-success, .badge.bg-success {
+  background: rgba(0, 255, 136, 0.15) !important;
+  color: var(--cyber-green) !important;
+}
+
+/* ====== Dropdowns ====== */
+.dropdown-menu {
+  background: var(--cyber-bg-card) !important;
+  border: 1px solid var(--cyber-border-bright) !important;
+  box-shadow: var(--cyber-glow-strong) !important;
+}
+.dropdown-item {
+  color: var(--cyber-text) !important;
+  font-family: var(--cyber-font-body) !important;
+  transition: all 0.2s ease;
+}
+.dropdown-item:hover {
+  background: rgba(0, 240, 255, 0.1) !important;
+  color: var(--cyber-neon) !important;
+}
+
+/* ====== Pagination ====== */
+.page-item .page-link {
+  background: var(--cyber-bg-card) !important;
+  border-color: var(--cyber-border) !important;
+  color: var(--cyber-text) !important;
+}
+.page-item.active .page-link {
+  background: rgba(0, 240, 255, 0.15) !important;
+  border-color: var(--cyber-neon) !important;
+  color: var(--cyber-neon) !important;
+}
+
+/* ====== Whale Panel ====== */
+.whale-card, #whale-panel .card {
+  background: linear-gradient(135deg, #0f1123 0%, #1a0a2e 100%) !important;
+  border: 1px solid var(--cyber-border-bright) !important;
+}
+
+/* ====== Close Button ====== */
+.close, .btn-close {
+  color: var(--cyber-text) !important;
+  text-shadow: none !important;
+  opacity: 0.7;
+}
+
+/* ====== Category Labels ====== */
+.category-header {
+  color: var(--cyber-neon) !important;
+  font-family: var(--cyber-font-heading) !important;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* ====== Scrollbar ====== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--cyber-bg-deep);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 240, 255, 0.2);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 240, 255, 0.4);
+}
+
+/* ====== Text Utilities ====== */
+.text-muted {
+  color: var(--cyber-text-muted) !important;
+}
+h1, h2, h3, h4, h5, h6 {
+  color: var(--cyber-text-bright) !important;
+}
+p {
+  color: var(--cyber-text) !important;
+}
+
+/* ====== Admin Sidebar ====== */
+.sidebar, .admin-sidebar, .col-md-2.sidebar {
+  background: var(--cyber-bg-card) !important;
+  border-right: 1px solid var(--cyber-border) !important;
+}
+.sidebar .nav-link {
+  color: var(--cyber-text) !important;
+  font-family: var(--cyber-font-body) !important;
+  border-left: 3px solid transparent;
+  transition: all 0.3s ease;
+}
+.sidebar .nav-link:hover {
+  color: var(--cyber-neon) !important;
+  background: rgba(0, 240, 255, 0.05) !important;
+  border-left-color: var(--cyber-neon);
+}
+.sidebar .nav-link.active {
+  color: var(--cyber-neon) !important;
+  background: rgba(0, 240, 255, 0.1) !important;
+  border-left-color: var(--cyber-neon);
+}
+
+/* ====== Code ====== */
+code, pre {
+  font-family: var(--cyber-font-body) !important;
+  color: var(--cyber-green) !important;
+  background: #0d1117 !important;
+}
+pre {
+  border: 1px solid var(--cyber-border) !important;
+  border-radius: 6px !important;
+  padding: 1rem !important;
+}
+
+/* ====== Background Scanline Effect ====== */
+body::after {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0, 240, 255, 0.008) 2px,
+    rgba(0, 240, 255, 0.008) 4px
+  );
+  pointer-events: none;
+  z-index: 9998;
+}
+
+/* ====== Selection ====== */
+::selection {
+  background: rgba(0, 240, 255, 0.3);
+  color: white;
+}

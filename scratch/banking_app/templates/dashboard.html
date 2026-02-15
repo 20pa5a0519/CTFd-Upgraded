@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Bank Dashboard</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            background-color: #f0f2f5;
+            padding: 20px;
+        }
+
+        .dashboard-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+        }
+
+        .balance-card {
+            background: linear-gradient(135deg, #1a73e8, #00c6ff);
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .flag-card {
+            background: #ffeb3b;
+            color: #333;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px dashed #fbc02d;
+            font-family: monospace;
+            font-size: 1.2em;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <div class="header">
+            <h1>Welcome, {{ user }}</h1>
+            <a href="/logout" style="color: #666; text-decoration: none;">Logout</a>
+        </div>
+
+        <div class="balance-card">
+            <h3>Current Balance</h3>
+            <h1>${{ balance }}.00</h1>
+        </div>
+
+        {% if user == 'admin' %}
+        <div class="flag-card">
+            <strong>SECRET FLAG:</strong> <br>
+            {{ flag }}
+        </div>
+        {% else %}
+        <div style="text-align: center; color: #666;">
+            <p>Log in as admin to see the secret.</p>
+        </div>
+        {% endif %}
+    </div>
+</body>
+
+</html>

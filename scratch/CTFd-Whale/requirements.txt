@@ -1,0 +1,6 @@
+docker>=5.0.0
+Flask-APScheduler>=1.12.0
+flask-redis>=0.4.0
+redis>=3.5.3
+pytest
+pytest-mock
